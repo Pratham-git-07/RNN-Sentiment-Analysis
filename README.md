@@ -12,6 +12,12 @@ This project implements a GRU-based RNN trained on the IMDB movie reviews datase
 
 The application provides an interactive interface where users can submit their own movie reviews and receive sentiment predictions.
 
+## Live Demo
+
+<https://rnn-sentiment-analysis-cw5xuwflgmuwwomn3emgqs.streamlit.app/>
+
+Try the deployed application by entering a movie review and receiving an instant sentiment prediction.
+
 ## Features
 
 - GRU-based deep learning architecture.
@@ -119,10 +125,3 @@ streamlit run main.py
 ```
 
 The application will launch in your browser.
-
-## Usage
-
-1. Open the Streamlit application.
-2. Enter a movie review.
-3. Submit the review for prediction.
-4. View the
